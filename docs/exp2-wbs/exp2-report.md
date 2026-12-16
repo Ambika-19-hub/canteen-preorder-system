@@ -40,7 +40,7 @@ Estimation works top-down and bottom-up. **Basic COCOMO** (organic mode, for sma
 2. Built the product-based WBS first, three levels deep (0 whole system, 1 component, 2 work package), and checked the 100% rule at every level (Section 6.2).
 3. Re-arranged the same 23 work packages into process-based, geographic-based and role-based views (Section 6.3). Each re-arranged box keeps its product WBS ID in brackets for traceability.
 4. Wrote a WBS dictionary entry for every work package, not just five (Section 6.4).
-5. Committed the four views (`exp2-wbs.drawio` plus PNG exports) and the dictionary to `docs/exp2-wbs/`.
+5. Committed the four views (`exp2-wbs.drawio`, one page per view) and the dictionary to `docs/exp2-wbs/`.
 
 **Lab 3 (estimation and schedule)**
 
@@ -78,13 +78,10 @@ Out of scope (from Experiment 1, so not in the WBS): stock and inventory managem
 
 ### 6.2 Product-based WBS
 
-![Product-based WBS](wbs-product.svg)
-
-*Figure 1a. Product-based WBS, three levels: 8 deliverables and 23 work packages. Source: `exp2-wbs.drawio`, page "Product-based WBS".*
 
 ![The product-based WBS open in ](../screenshots/exp2/Fig1b_drawio_Product_WBS.jpg)
 
-*Figure 1b. The product-based WBS open in the draw.io editor, saved as `ambika.drawio` (page "Product-based WBS").*
+*Figure 1. Product-based WBS in draw.io (`ambika.drawio`, page "Product-based WBS"): three levels, 8 deliverables and 23 work packages.*
 
 **100% rule check.**
 
@@ -97,29 +94,20 @@ Out of scope (from Experiment 1, so not in the WBS): stock and inventory managem
 
 ### 6.3 Process, geographic and role-based views
 
-![Process-based WBS](wbs-process.svg)
-
-*Figure 2a. Process-based WBS. Feature packages fall under Implementation because each one is built and unit-tested within its sprint; the phase-specific packages (requirements, design, end-to-end testing, deployment) carry the other phases.*
 
 ![The process-based WBS in the d](../screenshots/exp2/Fig2b_drawio_Process_WBS.jpg)
 
-*Figure 2b. The process-based WBS in the draw.io editor (page "Process-based WBS").*
+*Figure 2. Process-based WBS in draw.io. Feature packages fall under Implementation because each one is built and unit-tested within its sprint; the phase-specific packages (requirements, design, end-to-end testing, deployment) carry the other phases.*
 
-![Geographic-based WBS](wbs-geographic.svg)
-
-*Figure 3a. Geographic-based WBS. Work that needs the canteen, its staff or student testers (staff screens, slot capacity, sales report, prototype review, requirements, demo) is done on the Vellore campus; work that needs only a laptop is done remotely from Chennai; CI, testing environments and production are in the cloud.*
 
 ![The geographic-based WBS in th](../screenshots/exp2/Fig3b_drawio_Geographic_WBS.jpg)
 
-*Figure 3b. The geographic-based WBS in the draw.io editor (page "Geographic-based WBS").*
+*Figure 3. Geographic-based WBS in draw.io. Work that needs the canteen, its staff or student testers (staff screens, slot capacity, sales report, prototype review, requirements, demo) is done on the Vellore campus; work that needs only a laptop is done remotely from Chennai; CI, testing environments and production are in the cloud.*
 
-![Role-based WBS](wbs-role.svg)
-
-*Figure 4a. Role-based WBS. As this is an individual project, I hold all five roles; the view shows which role is accountable for each package.*
 
 ![The role-based WBS in the draw](../screenshots/exp2/Fig4b_drawio_Role_WBS.jpg)
 
-*Figure 4b. The role-based WBS in the draw.io editor (page "Role-based WBS").*
+*Figure 4. Role-based WBS in draw.io. As this is an individual project, I hold all five roles; the view shows which role is accountable for each package.*
 
 | WBS type | Level 1 elements for the Canteen Pre-order and Token System |
 |---|---|
@@ -335,7 +323,7 @@ The Canteen Pre-order and Token System was broken down into a three-level produc
 
 - Repository: https://github.com/Ambika-19-hub/canteen-preorder-system
 - Tag: `exp2-final`
-- Files in `docs/exp2-wbs/`: `exp2-report.md`, `exp2-wbs.drawio`, `wbs-product.png`, `wbs-process.png`, `wbs-geographic.png`, `wbs-role.png`, `exp2-wbs-dictionary.md`, `exp2-estimation.xlsx`, `exp2-schedule.xml`, `exp2-schedule.pod`, `exp2-gantt.pdf`; screenshots in `docs/screenshots/exp2/`
+- Files in `docs/exp2-wbs/`: `exp2-report.md`, `exp2-wbs.drawio`, `exp2-wbs-dictionary.md`, `exp2-estimation.xlsx`, `exp2-schedule.xml`, `exp2-schedule.pod`, `exp2-gantt.pdf`; screenshots in `docs/screenshots/exp2/`
 
 
 ![GitHub docs folder](../screenshots/exp2/Fig11_GitHub_Docs_Folder.jpg)

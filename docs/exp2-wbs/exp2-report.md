@@ -325,9 +325,9 @@ The Canteen Pre-order and Token System was broken down into a three-level produc
 
 ## 9. Repository link and tag
 
-- Repository: https://github.com/Ambika-19-hub/canteen-preorder-system
-- Tag: `exp2-final`
-- Files in `docs/exp2-wbs/`: `exp2-report.md`, `exp2-wbs.drawio`, `exp2-wbs-dictionary.md`, `exp2-estimation.xlsx`, `exp2-schedule.xml`, `exp2-schedule.pod`, `exp2-gantt.pdf`; screenshots in `docs/screenshots/exp2/`
+- Repository: [https://github.com/Ambika-19-hub/canteen-preorder-system](https://github.com/Ambika-19-hub/canteen-preorder-system)
+- Tag: [`exp2-final`](https://github.com/Ambika-19-hub/canteen-preorder-system/releases/tag/exp2-final) (folder at the tag: [docs/exp2-wbs](https://github.com/Ambika-19-hub/canteen-preorder-system/tree/exp2-final/docs/exp2-wbs))
+- Files in `docs/exp2-wbs/`: [exp2-report.pdf](https://github.com/Ambika-19-hub/canteen-preorder-system/blob/exp2-final/docs/exp2-wbs/exp2-report.pdf), [exp2-report.md](https://github.com/Ambika-19-hub/canteen-preorder-system/blob/exp2-final/docs/exp2-wbs/exp2-report.md), [exp2-wbs.drawio](https://github.com/Ambika-19-hub/canteen-preorder-system/blob/exp2-final/docs/exp2-wbs/exp2-wbs.drawio), [exp2-wbs-dictionary.md](https://github.com/Ambika-19-hub/canteen-preorder-system/blob/exp2-final/docs/exp2-wbs/exp2-wbs-dictionary.md), [exp2-estimation.xlsx](https://github.com/Ambika-19-hub/canteen-preorder-system/blob/exp2-final/docs/exp2-wbs/exp2-estimation.xlsx), [exp2-schedule.pod](https://github.com/Ambika-19-hub/canteen-preorder-system/blob/exp2-final/docs/exp2-wbs/exp2-schedule.pod), [exp2-schedule.xml](https://github.com/Ambika-19-hub/canteen-preorder-system/blob/exp2-final/docs/exp2-wbs/exp2-schedule.xml), [exp2-gantt.pdf](https://github.com/Ambika-19-hub/canteen-preorder-system/blob/exp2-final/docs/exp2-wbs/exp2-gantt.pdf); screenshots in [docs/screenshots/exp2](https://github.com/Ambika-19-hub/canteen-preorder-system/tree/exp2-final/docs/screenshots/exp2)
 
 
 ![GitHub docs folder](../screenshots/exp2/Fig11_GitHub_Docs_Folder.jpg)

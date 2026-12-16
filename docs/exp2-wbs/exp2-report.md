@@ -85,7 +85,7 @@ Out of scope (from Experiment 1, so not in the WBS): stock and inventory managem
 
 ![The product-based WBS open in ](../screenshots/exp2/Fig1b_drawio_Product_WBS.jpg)
 
-*Figure 1b. The product-based WBS open in the draw.io editor (`exp2-wbs.drawio`, page "Product-based WBS").*
+*Figure 1b. The product-based WBS open in the draw.io editor, saved as `ambika.drawio` (page "Product-based WBS").*
 
 **100% rule check.**
 

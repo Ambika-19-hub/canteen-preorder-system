@@ -184,11 +184,11 @@ Size counts hand-written, delivered source lines; tests, generated code and thir
 
 ![Inputs sheet](../screenshots/exp2/Fig5_Inputs_Sheet.png)
 
-*Figure 5. Inputs sheet of `exp2-estimation.xlsx`: the assumptions used by the formulas (blue = editable input).*
+*Figure 5. Inputs sheet of `exp2-estimation.xlsx` open in Excel: the assumptions used by the formulas.*
 
 ![COCOMO sheet](../screenshots/exp2/Fig6_COCOMO_Sheet.png)
 
-*Figure 6. COCOMO sheet: size per component and the formulas for effort, duration, staff and cost.*
+*Figure 6. COCOMO sheet in Excel: size per component and the results for effort, duration, staff and cost.*
 
 ### 6.6 Three-point (PERT) estimates
 
@@ -225,7 +225,7 @@ Worked example, 3.1 Payment gateway integration: Te = (4 + 4×6 + 12) ÷ 6 = 40 
 
 ![PERT sheet](../screenshots/exp2/Fig7_PERT_Sheet.png)
 
-*Figure 7. PERT sheet: O, M and P for each work package, with Te, σ, effort and cost calculated by formula, and the critical-path PERT figures below.*
+*Figure 7. PERT sheet in Excel: O, M and P for each work package with Te, σ, effort and cost, and the critical-path PERT figures below.*
 
 ### 6.7 Cost estimation and comparison of the two methods
 

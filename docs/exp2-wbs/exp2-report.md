@@ -265,10 +265,8 @@ The plan (ProjectLibre, `exp2-schedule.pod`) starts on Mon 14 Dec 2026. Work pac
 **Project-level PERT.** σ of the critical path = √(Σσ²) = 2.84 days. The probability of finishing the dependency-only path within 70 plan days is 72%, and a 90% confidence length is 72.0 days.
 
 
-<div class="landscape"><img src="../screenshots/exp2/Fig8_ProjectLibre_Gantt.png" alt="Gantt chart in ProjectLibre"><p><em>Figure 8. Gantt chart in ProjectLibre: work packages indented under their level-1 element, finish-to-start links, and the levelled schedule. Release to production falls on 14 Apr 2027 and the project finishes on Mon 19 Apr 2027.</em></p></div>
-<div class="landscape"><img src="../screenshots/exp2/Fig9a_ProjectLibre_Network.png" alt="Network diagram, left part"><p><em>Figure 9a. Network diagram in ProjectLibre, left part: planning, setup, spikes, accounts and the menu tasks.</em></p></div>
-<div class="landscape"><img src="../screenshots/exp2/Fig9b_ProjectLibre_Network.png" alt="Network diagram, middle part"><p><em>Figure 9b. Network diagram, middle part: the order-to-token flow (cart, slot, payment, token, kitchen queue).</em></p></div>
-<div class="landscape"><img src="../screenshots/exp2/Fig9c_ProjectLibre_Network.png" alt="Network diagram, right part"><p><em>Figure 9c. Network diagram, right part: refunds, sales summary, testing, deployment, release and the final report. ProjectLibre dropped two links on import (4.2 → 4.3 and 5.1/4.3 → 5.2), so <i>Order status updates</i> and <i>Order event notifications</i> appear without incoming arrows in Figure 9a; their dates are held by their Start No Earlier Than dates.</em></p></div>
+<div class="landscape"><img src="gantt.svg" alt="Gantt chart"><p><em>Figure 8. Gantt chart of the levelled plan, with the same dates as the ProjectLibre plan (<code>exp2-schedule.xml</code>). Orange bars are on the critical path found from dependencies alone; blue bars have slack. Key dates: order-to-token flow (4.1) done Tue 23 Feb 2027; release to production Wed 14 Apr 2027; project complete Mon 19 Apr 2027.</em></p></div>
+<div class="landscape"><img src="network-diagram.svg" alt="Network diagram"><p><em>Figure 9. Network diagram (activity on node) of the finish-to-start dependencies. The orange chain is the critical path; blue packages have slack.</em></p></div>
 
 ### 6.9 Resources, histogram and levelling
 

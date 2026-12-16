@@ -265,7 +265,7 @@ The plan (ProjectLibre, `exp2-schedule.pod`) starts on Mon 14 Dec 2026. Work pac
 **Project-level PERT.** σ of the critical path = √(Σσ²) = 2.84 days. The probability of finishing the dependency-only path within 70 plan days is 72%, and a 90% confidence length is 72.0 days.
 
 
-<div class="landscape"><img src="gantt.svg" alt="Gantt chart"><p><em>Figure 8. Gantt chart of the levelled plan, with the same dates as <code>exp2-schedule.pod</code>. Orange bars are on the critical path found from dependencies alone; blue bars have slack. Key dates: order-to-token flow (4.1) done Tue 23 Feb 2027; release to production Wed 14 Apr 2027; project complete Mon 19 Apr 2027.</em></p></div>
+<div class="landscape"><img src="../screenshots/exp2/Fig8_ProjectLibre_Gantt.png" alt="Gantt chart in ProjectLibre"><p><em>Figure 8. Gantt chart in ProjectLibre: work packages indented under their level-1 element, finish-to-start links, and the levelled schedule. Release to production falls on 14 Apr 2027 and the project finishes on Mon 19 Apr 2027.</em></p></div>
 
 ### 6.9 Resources, histogram and levelling
 

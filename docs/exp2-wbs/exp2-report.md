@@ -56,7 +56,7 @@ Estimation works top-down and bottom-up. **Basic COCOMO** (organic mode, for sma
 
 - **Individual project.** Every work package has the same owner. The role-based view therefore shows which role (hat) I wear for each package rather than different people, and the geographic view uses the two locations the manual suggests as places where I work: on campus in Vellore, beside the canteen and its staff, and remotely from Chennai on my own machine. Cloud work is a third branch, as in the worked example.
 - **Plan day.** One plan day = 4 focused hours, since this project runs alongside other courses. The ProjectLibre resource is set to 50% maximum units, so an 8-hour ProjectLibre day books exactly 4 hours of work. All work packages fall between 8.7 and 26.7 hours, inside the 8–80 hour rule.
-- **Levelling by hand.** ProjectLibre's desktop version does not level resources automatically, so I levelled by adding 5 finish-to-start links that put parallel tasks one after another (Section 6.9).
+- **Levelling by hand.** ProjectLibre's desktop version does not level resources automatically, so I levelled by hand with a *Start No Earlier Than* date on each task (Section 6.9).
 - **Holidays.** 25 Dec, 1 Jan, 14–15 Jan (Pongal) and 26 Jan are non-working days in the project calendar.
 
 ## 6. Outputs
@@ -275,9 +275,9 @@ I am the only resource (Ambika Tikoo, maximum 50% units = 4 h per working day) a
 
 *Figure 9. Resource histogram before and after levelling.*
 
-**Levelling.** I added these finish-to-start links so that I work on one package at a time, choosing the order that keeps the critical chain moving first:
+**Levelling.** ProjectLibre's desktop version has no automatic levelling, so I levelled by hand. I chose the order in which I work on the packages, keeping the critical chain moving first, and gave every task a *Start No Earlier Than* date equal to its levelled start. The dependency links stay as they are. The main changes to the dependency-only order:
 
-| Task | Now also waits for | Reason |
+| Task | Now done after | Reason |
 |---|---|---|
 | 7.2 Sprint 0 risk spikes | 7.1 Repository, CI and dev environment | Set up the repo and CI before the spikes, so spike code lands in the repo |
 | 3.1 Payment gateway integration | 2.2 Pickup slot selection | Finish slot selection before payment, as checkout needs the chosen slot |
@@ -285,7 +285,7 @@ I am the only resource (Ambika Tikoo, maximum 50% units = 4 h per working day) a
 | 5.1 Notification service integration | 2.3 Slot capacity control | Notifications have the most slack; start them after slot capacity |
 | 3.2 Cancellation and refund | 5.2 Order event notifications | With 5.2 done, the refund flow can send its refunded message as soon as it is built |
 
-After levelling, no week exceeds capacity. The finish moves from 68.3 to 85.5 plan days (Mon 19 Apr 2027), which equals the sum of all Te values: one person doing 85.5 days of work cannot finish sooner. A side effect is that every task is now on one chain, so ProjectLibre shows the whole sequence as critical. Any slip anywhere now delays the end date, so I will track progress weekly at each sprint review and protect the start of 7.3 testing.
+After levelling, no week exceeds capacity. The finish moves from 68.3 to 85.5 plan days (Mon 19 Apr 2027), which equals the sum of all Te values: one person doing 85.5 days of work cannot finish sooner. A side effect is that the tasks now form one chain with no free time between them. Any slip anywhere now delays the end date, so I will track progress weekly at each sprint review and protect the start of 7.3 testing.
 
 ## 7. Consistency check against earlier experiments
 

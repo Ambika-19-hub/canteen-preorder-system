@@ -265,8 +265,12 @@ The plan (ProjectLibre, `exp2-schedule.pod`) starts on Mon 14 Dec 2026. Work pac
 **Project-level PERT.** σ of the critical path = √(Σσ²) = 2.84 days. The probability of finishing the dependency-only path within 70 plan days is 72%, and a 90% confidence length is 72.0 days.
 
 
-<div class="landscape"><img src="gantt.svg" alt="Gantt chart"><p><em>Figure 8. Gantt chart of the levelled plan, with the same dates as the ProjectLibre plan (<code>exp2-schedule.xml</code>). Orange bars are on the critical path found from dependencies alone; blue bars have slack. Key dates: order-to-token flow (4.1) done Tue 23 Feb 2027; release to production Wed 14 Apr 2027; project complete Mon 19 Apr 2027.</em></p></div>
-<div class="landscape"><img src="network-diagram.svg" alt="Network diagram"><p><em>Figure 9. Network diagram (activity on node) of the finish-to-start dependencies. The orange chain is the critical path; blue packages have slack.</em></p></div>
+<div class="landscape"><img src="gantt.svg" alt="Gantt chart"><p><em>Figure 8a. Gantt chart of the levelled plan, with the same dates as the ProjectLibre plan (<code>exp2-schedule.xml</code>). Orange bars are on the critical path found from dependencies alone; blue bars have slack. Key dates: order-to-token flow (4.1) done Tue 23 Feb 2027; release to production Wed 14 Apr 2027; project complete Mon 19 Apr 2027.</em></p></div>
+<div class="landscape"><img src="../screenshots/exp2/Fig8b_ProjectLibre_Gantt.png" alt="Gantt chart in ProjectLibre"><p><em>Figure 8b. The same plan open in ProjectLibre (Gantt view): work packages indented under their level-1 element, finish-to-start links, and Release to production on 14 Apr 2027.</em></p></div>
+<div class="landscape"><img src="network-diagram.svg" alt="Network diagram"><p><em>Figure 9a. Network diagram (activity on node) of the finish-to-start dependencies. The orange chain is the critical path; blue packages have slack.</em></p></div>
+<div class="landscape"><img src="../screenshots/exp2/Fig9b_ProjectLibre_Network.png" alt="ProjectLibre network, left"><p><em>Figure 9b. ProjectLibre Network view, left part: planning, setup, spikes, accounts and the menu tasks.</em></p></div>
+<div class="landscape"><img src="../screenshots/exp2/Fig9c_ProjectLibre_Network.png" alt="ProjectLibre network, middle"><p><em>Figure 9c. ProjectLibre Network view, middle part: the order-to-token flow.</em></p></div>
+<div class="landscape"><img src="../screenshots/exp2/Fig9d_ProjectLibre_Network.png" alt="ProjectLibre network, right"><p><em>Figure 9d. ProjectLibre Network view, right part: refunds, sales summary, testing, deployment, release and final report. ProjectLibre dropped two links on import (4.2 → 4.3 and 5.1/4.3 → 5.2), so those two tasks show no incoming arrows in Figure 9b; Figure 9a shows the full set of links, and the dates are held by each task's Start No Earlier Than date.</em></p></div>
 
 ### 6.9 Resources, histogram and levelling
 

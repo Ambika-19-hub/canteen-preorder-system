@@ -266,6 +266,9 @@ The plan (ProjectLibre, `exp2-schedule.pod`) starts on Mon 14 Dec 2026. Work pac
 
 
 <div class="landscape"><img src="../screenshots/exp2/Fig8_ProjectLibre_Gantt.png" alt="Gantt chart in ProjectLibre"><p><em>Figure 8. Gantt chart in ProjectLibre: work packages indented under their level-1 element, finish-to-start links, and the levelled schedule. Release to production falls on 14 Apr 2027 and the project finishes on Mon 19 Apr 2027.</em></p></div>
+<div class="landscape"><img src="../screenshots/exp2/Fig9a_ProjectLibre_Network.png" alt="Network diagram, left part"><p><em>Figure 9a. Network diagram in ProjectLibre, left part: planning, setup, spikes, accounts and the menu tasks.</em></p></div>
+<div class="landscape"><img src="../screenshots/exp2/Fig9b_ProjectLibre_Network.png" alt="Network diagram, middle part"><p><em>Figure 9b. Network diagram, middle part: the order-to-token flow (cart, slot, payment, token, kitchen queue).</em></p></div>
+<div class="landscape"><img src="../screenshots/exp2/Fig9c_ProjectLibre_Network.png" alt="Network diagram, right part"><p><em>Figure 9c. Network diagram, right part: refunds, sales summary, testing, deployment, release and the final report. ProjectLibre dropped two links on import (4.2 → 4.3 and 5.1/4.3 → 5.2), so <i>Order status updates</i> and <i>Order event notifications</i> appear without incoming arrows in Figure 9a; their dates are held by their Start No Earlier Than dates.</em></p></div>
 
 ### 6.9 Resources, histogram and levelling
 
@@ -273,7 +276,7 @@ I am the only resource (Ambika Tikoo, maximum 50% units = 4 h per working day) a
 
 ![Resource histogram](resource-histogram.svg)
 
-*Figure 9. Resource histogram before and after levelling.*
+*Figure 10. Resource histogram before and after levelling.*
 
 **Levelling.** ProjectLibre's desktop version has no automatic levelling, so I levelled by hand. I chose the order in which I work on the packages, keeping the critical chain moving first, and gave every task a *Start No Earlier Than* date equal to its levelled start. The dependency links stay as they are. The main changes to the dependency-only order:
 
@@ -325,25 +328,25 @@ The Canteen Pre-order and Token System was broken down into a three-level produc
 - Files in `docs/exp2-wbs/`: `exp2-report.md`, `exp2-wbs.drawio`, `exp2-wbs-dictionary.md`, `exp2-estimation.xlsx`, `exp2-schedule.xml`, `exp2-schedule.pod`, `exp2-gantt.pdf`; screenshots in `docs/screenshots/exp2/`
 
 
-![GitHub docs folder](../screenshots/exp2/Fig10_GitHub_Docs_Folder.jpg)
+![GitHub docs folder](../screenshots/exp2/Fig11_GitHub_Docs_Folder.jpg)
 
-*Figure 10. The `docs/exp2-wbs/` folder on GitHub with all Experiment 2 files.*
+*Figure 11. The `docs/exp2-wbs/` folder on GitHub with all Experiment 2 files.*
 
-![GitHub README](../screenshots/exp2/Fig11_GitHub_README.jpg)
+![GitHub README](../screenshots/exp2/Fig12_GitHub_README.jpg)
 
-*Figure 11. Repository README on GitHub with the new Experiment 2 section.*
+*Figure 12. Repository README on GitHub with the new Experiment 2 section.*
 
-![GitHub report preview](../screenshots/exp2/Fig12_GitHub_Report_Preview.jpg)
+![GitHub report preview](../screenshots/exp2/Fig13_GitHub_Report_Preview.jpg)
 
-*Figure 12. `exp2-report.md` rendered on GitHub, showing the product-based WBS.*
+*Figure 13. `exp2-report.md` rendered on GitHub, showing the product-based WBS.*
 
-![GitHub commits](../screenshots/exp2/Fig13_GitHub_Commits.jpg)
+![GitHub commits](../screenshots/exp2/Fig14_GitHub_Commits.jpg)
 
-*Figure 13. Commit history on `main`: the two Experiment 2 commits on 16 Dec 2026 after the Experiment 1 work.*
+*Figure 14. Commit history on `main`: the two Experiment 2 commits on 16 Dec 2026 after the Experiment 1 work.*
 
-![GitHub tags](../screenshots/exp2/Fig14_GitHub_Tags.jpg)
+![GitHub tags](../screenshots/exp2/Fig15_GitHub_Tags.jpg)
 
-*Figure 14. Tags page on GitHub showing `exp1-final` and `exp2-final`.*
+*Figure 15. Tags page on GitHub showing `exp1-final` and `exp2-final`.*
 
 
 ## 10. AI-use declaration

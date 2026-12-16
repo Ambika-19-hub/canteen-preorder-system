@@ -167,6 +167,14 @@ Size counts hand-written, delivered source lines; tests, generated code and thir
 
 **Rate assumption.** ₹50,000 per person-month, the assumed monthly cost to a company of a junior full-stack developer in Tamil Nadu. It can be changed in the blue cell on the *Inputs* sheet, and every cost updates.
 
+![Inputs sheet](../screenshots/exp2/Fig5_Inputs_Sheet.png)
+
+*Figure 5. Inputs sheet of `exp2-estimation.xlsx`: every assumption in one place (blue = editable input, yellow = key assumption), plus the holiday list used by the schedule.*
+
+![COCOMO sheet](../screenshots/exp2/Fig6_COCOMO_Sheet.png)
+
+*Figure 6. COCOMO sheet: size per component, the E, D, staff and cost formulas, and the cross-check against the bottom-up PERT effort.*
+
 ### 6.6 Three-point (PERT) estimates
 
 Durations in plan days (1 plan day = 4 focused hours). Te = (O + 4M + P) ÷ 6; σ = (P − O) ÷ 6.
@@ -199,6 +207,10 @@ Durations in plan days (1 plan day = 4 focused hours). Te = (O + 4M + P) ÷ 6; �
 | | **Total** | 54 | 80 | 139 | **85.5** | | **342** |
 
 Worked example, 3.1 Payment gateway integration: Te = (4 + 4×6 + 12) ÷ 6 = 40 ÷ 6 = 6.67 days, σ = (12 − 4) ÷ 6 = 1.33 days. It has the widest spread of any package because of gateway sandbox delays and callback edge cases (risk SP-01 from Experiment 1), so its expected time sits well above the most likely value.
+
+![PERT sheet](../screenshots/exp2/Fig7_PERT_Sheet.png)
+
+*Figure 7. PERT sheet: O, M and P for each work package, with Te, σ, variance, effort hours and cost calculated by formula, and the project-level PERT figures at the bottom.*
 
 ### 6.7 Cost estimation and comparison of the two methods
 
@@ -244,11 +256,15 @@ The plan (ProjectLibre, `exp2-schedule.pod`) starts on Mon 14 Dec 2026. Work pac
 
 *ES and EF in plan days from the start, with dependencies only (no limit on people).*
 
+
 **Critical path:** 8.1 → 7.2 → 8.2 → 8.3 → 6.1 → 1.2 → 1.1 → 2.1 → 3.1 → 4.1 → 4.2 → 4.3 → 3.2 → 6.2 → 7.3 → 7.4 → 8.4. Its length is **68.33 plan days**, which with unlimited people would finish on Thu 25 Mar 2027. The path runs through planning, requirements and design, then the order-to-token flow (menu, cart, payment, token, kitchen queue, status), then refunds, the sales summary, testing, deployment and the final demo. Packages with slack: 7.1 (11.50 days), 2.2 (6.67), 2.3 (17.67), 4.4 (5.33), 5.1 (46.00) and 5.2 (4.50).
 
 **Project-level PERT.** σ of the critical path = √(Σσ²) = 2.84 days. The probability of finishing the dependency-only path within 70 plan days is 72%, and a 90% confidence length is 72.0 days.
 
-<div class="landscape"><img src="gantt.svg" alt="Gantt chart"><p><em>Figure 5. Gantt chart of the levelled plan, with the same dates as <code>exp2-schedule.pod</code>. Orange bars are on the critical path found from dependencies alone; blue bars have slack. Key dates: order-to-token flow (4.1) done Tue 23 Feb 2027; release to production Wed 14 Apr 2027; project complete Mon 19 Apr 2027.</em></p></div>
+<div class="landscape"><img src="../screenshots/exp2/Fig8_CPM_Schedule_Sheet.png" alt="CPM schedule sheet"><p><em>Figure 8. Schedule sheet: the forward and backward pass (ES, EF, LS, LF, slack) and the levelled start and finish dates, all as formulas, used to cross-check ProjectLibre.</em></p></div>
+<div class="landscape"><img src="network-diagram.svg" alt="Network diagram"><p><em>Figure 9. Network diagram (activity on node) of the dependency links, matching ProjectLibre's Network view. The orange chain is the critical path; blue packages have slack.</em></p></div>
+
+<div class="landscape"><img src="gantt.svg" alt="Gantt chart"><p><em>Figure 10. Gantt chart of the levelled plan, with the same dates as <code>exp2-schedule.pod</code>. Orange bars are on the critical path found from dependencies alone; blue bars have slack. Key dates: order-to-token flow (4.1) done Tue 23 Feb 2027; release to production Wed 14 Apr 2027; project complete Mon 19 Apr 2027.</em></p></div>
 
 ### 6.9 Resources, histogram and levelling
 
@@ -256,7 +272,7 @@ I am the only resource (Ambika Tikoo, maximum 50% units = 4 h per working day) a
 
 ![Resource histogram](resource-histogram.svg)
 
-*Figure 6. Resource histogram before and after levelling.*
+*Figure 11. Resource histogram before and after levelling.*
 
 **Levelling.** I added these finish-to-start links so that I work on one package at a time, choosing the order that keeps the critical chain moving first:
 
@@ -305,7 +321,12 @@ The Canteen Pre-order and Token System was broken down into a three-level produc
 
 - Repository: https://github.com/Ambika-19-hub/canteen-preorder-system
 - Tag: `exp2-final`
-- Files in `docs/exp2-wbs/`: `exp2-report.md`, `exp2-wbs.drawio`, `wbs-product.png`, `wbs-process.png`, `wbs-geographic.png`, `wbs-role.png`, `exp2-wbs-dictionary.md`, `exp2-estimation.xlsx`, `exp2-schedule.pod`, `exp2-gantt.pdf`
+- Files in `docs/exp2-wbs/`: `exp2-report.md`, `exp2-wbs.drawio`, `wbs-product.png`, `wbs-process.png`, `wbs-geographic.png`, `wbs-role.png`, `exp2-wbs-dictionary.md`, `exp2-estimation.xlsx`, `exp2-schedule.xml`, `exp2-schedule.pod`, `exp2-gantt.pdf`; screenshots in `docs/screenshots/exp2/`
+
+![Repository state](../screenshots/exp2/Fig12_Repository_Tag.png)
+
+*Figure 12. Repository state after the Experiment 2 commit: the `exp2-final` tag on GitHub and the files under `docs/exp2-wbs/`.*
+
 
 ## 10. AI-use declaration
 

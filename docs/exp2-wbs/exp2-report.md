@@ -58,7 +58,6 @@ Estimation works top-down and bottom-up. **Basic COCOMO** (organic mode, for sma
 - **Plan day.** One plan day = 4 focused hours, since this project runs alongside other courses. The ProjectLibre resource is set to 50% maximum units, so an 8-hour ProjectLibre day books exactly 4 hours of work. All work packages fall between 8.7 and 26.7 hours, inside the 8–80 hour rule.
 - **Levelling by hand.** ProjectLibre's desktop version does not level resources automatically, so I levelled by adding 5 finish-to-start links that put parallel tasks one after another (Section 6.9).
 - **Holidays.** 25 Dec, 1 Jan, 14–15 Jan (Pongal) and 26 Jan are non-working days in the project calendar.
-- **Extra artefact.** The spreadsheet also computes the critical path (ES, EF, LS, LF, slack) with formulas, as a cross-check on ProjectLibre.
 
 ## 6. Outputs
 
@@ -185,11 +184,11 @@ Size counts hand-written, delivered source lines; tests, generated code and thir
 
 ![Inputs sheet](../screenshots/exp2/Fig5_Inputs_Sheet.png)
 
-*Figure 5. Inputs sheet of `exp2-estimation.xlsx`: every assumption in one place (blue = editable input, yellow = key assumption), plus the holiday list used by the schedule.*
+*Figure 5. Inputs sheet of `exp2-estimation.xlsx`: the assumptions used by the formulas (blue = editable input).*
 
 ![COCOMO sheet](../screenshots/exp2/Fig6_COCOMO_Sheet.png)
 
-*Figure 6. COCOMO sheet: size per component, the E, D, staff and cost formulas, and the cross-check against the bottom-up PERT effort.*
+*Figure 6. COCOMO sheet: size per component and the formulas for effort, duration, staff and cost.*
 
 ### 6.6 Three-point (PERT) estimates
 
@@ -226,7 +225,7 @@ Worked example, 3.1 Payment gateway integration: Te = (4 + 4×6 + 12) ÷ 6 = 40 
 
 ![PERT sheet](../screenshots/exp2/Fig7_PERT_Sheet.png)
 
-*Figure 7. PERT sheet: O, M and P for each work package, with Te, σ, variance, effort hours and cost calculated by formula, and the project-level PERT figures at the bottom.*
+*Figure 7. PERT sheet: O, M and P for each work package, with Te, σ, effort and cost calculated by formula, and the critical-path PERT figures below.*
 
 ### 6.7 Cost estimation and comparison of the two methods
 
@@ -277,10 +276,9 @@ The plan (ProjectLibre, `exp2-schedule.pod`) starts on Mon 14 Dec 2026. Work pac
 
 **Project-level PERT.** σ of the critical path = √(Σσ²) = 2.84 days. The probability of finishing the dependency-only path within 70 plan days is 72%, and a 90% confidence length is 72.0 days.
 
-<div class="landscape"><img src="../screenshots/exp2/Fig8_CPM_Schedule_Sheet.png" alt="CPM schedule sheet"><p><em>Figure 8. Schedule sheet: the forward and backward pass (ES, EF, LS, LF, slack) and the levelled start and finish dates, all as formulas, used to cross-check ProjectLibre.</em></p></div>
-<div class="landscape"><img src="network-diagram.svg" alt="Network diagram"><p><em>Figure 9. Network diagram (activity on node) of the dependency links, matching ProjectLibre's Network view. The orange chain is the critical path; blue packages have slack.</em></p></div>
+<div class="landscape"><img src="network-diagram.svg" alt="Network diagram"><p><em>Figure 8. Network diagram (activity on node) of the dependency links, matching ProjectLibre's Network view. The orange chain is the critical path; blue packages have slack.</em></p></div>
 
-<div class="landscape"><img src="gantt.svg" alt="Gantt chart"><p><em>Figure 10. Gantt chart of the levelled plan, with the same dates as <code>exp2-schedule.pod</code>. Orange bars are on the critical path found from dependencies alone; blue bars have slack. Key dates: order-to-token flow (4.1) done Tue 23 Feb 2027; release to production Wed 14 Apr 2027; project complete Mon 19 Apr 2027.</em></p></div>
+<div class="landscape"><img src="gantt.svg" alt="Gantt chart"><p><em>Figure 9. Gantt chart of the levelled plan, with the same dates as <code>exp2-schedule.pod</code>. Orange bars are on the critical path found from dependencies alone; blue bars have slack. Key dates: order-to-token flow (4.1) done Tue 23 Feb 2027; release to production Wed 14 Apr 2027; project complete Mon 19 Apr 2027.</em></p></div>
 
 ### 6.9 Resources, histogram and levelling
 
@@ -288,7 +286,7 @@ I am the only resource (Ambika Tikoo, maximum 50% units = 4 h per working day) a
 
 ![Resource histogram](resource-histogram.svg)
 
-*Figure 11. Resource histogram before and after levelling.*
+*Figure 10. Resource histogram before and after levelling.*
 
 **Levelling.** I added these finish-to-start links so that I work on one package at a time, choosing the order that keeps the critical chain moving first:
 
@@ -340,25 +338,25 @@ The Canteen Pre-order and Token System was broken down into a three-level produc
 - Files in `docs/exp2-wbs/`: `exp2-report.md`, `exp2-wbs.drawio`, `wbs-product.png`, `wbs-process.png`, `wbs-geographic.png`, `wbs-role.png`, `exp2-wbs-dictionary.md`, `exp2-estimation.xlsx`, `exp2-schedule.xml`, `exp2-schedule.pod`, `exp2-gantt.pdf`; screenshots in `docs/screenshots/exp2/`
 
 
-![GitHub docs folder](../screenshots/exp2/Fig12_GitHub_Docs_Folder.jpg)
+![GitHub docs folder](../screenshots/exp2/Fig11_GitHub_Docs_Folder.jpg)
 
-*Figure 12. The `docs/exp2-wbs/` folder on GitHub with all Experiment 2 files.*
+*Figure 11. The `docs/exp2-wbs/` folder on GitHub with all Experiment 2 files.*
 
-![GitHub README](../screenshots/exp2/Fig13_GitHub_README.jpg)
+![GitHub README](../screenshots/exp2/Fig12_GitHub_README.jpg)
 
-*Figure 13. Repository README on GitHub with the new Experiment 2 section.*
+*Figure 12. Repository README on GitHub with the new Experiment 2 section.*
 
-![GitHub report preview](../screenshots/exp2/Fig14_GitHub_Report_Preview.jpg)
+![GitHub report preview](../screenshots/exp2/Fig13_GitHub_Report_Preview.jpg)
 
-*Figure 14. `exp2-report.md` rendered on GitHub, showing the product-based WBS.*
+*Figure 13. `exp2-report.md` rendered on GitHub, showing the product-based WBS.*
 
-![GitHub commits](../screenshots/exp2/Fig15_GitHub_Commits.jpg)
+![GitHub commits](../screenshots/exp2/Fig14_GitHub_Commits.jpg)
 
-*Figure 15. Commit history on `main`: the two Experiment 2 commits on 16 Dec 2026 after the Experiment 1 work.*
+*Figure 14. Commit history on `main`: the two Experiment 2 commits on 16 Dec 2026 after the Experiment 1 work.*
 
-![GitHub tags](../screenshots/exp2/Fig16_GitHub_Tags.jpg)
+![GitHub tags](../screenshots/exp2/Fig15_GitHub_Tags.jpg)
 
-*Figure 16. Tags page on GitHub showing `exp1-final` and `exp2-final`.*
+*Figure 15. Tags page on GitHub showing `exp1-final` and `exp2-final`.*
 
 
 ## 10. AI-use declaration

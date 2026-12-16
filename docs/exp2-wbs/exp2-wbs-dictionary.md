@@ -1,0 +1,29 @@
+# WBS dictionary: Canteen Pre-order and Token System
+
+Owner of every work package: Ambika Tikoo. Effort in hours = Te × 4.
+
+| ID | Work package | Backlog items | Deliverable | Role | Location | Phase | Effort (h) | Predecessors | Acceptance criterion |
+|---|---|---|---|---|---|---|---|---|---|
+| 1.1 | Menu browsing screen | US-01 | Student menu page showing today's items, prices and availability | Developer | Chennai | Implementation | 12.7 | 1.2 | Menu loads in under 2 s; unavailable items are greyed out and cannot be added to the cart |
+| 1.2 | Menu item management | US-10 | Manager screens to add, edit, price and mark items unavailable | Developer | Vellore | Implementation | 12.7 | 6.1 | A change made by the manager appears on the student menu without a redeploy |
+| 2.1 | Cart and order placement | US-02 | Cart, order summary and order-creation API | Developer | Chennai | Implementation | 17.3 | 1.1 | An order is stored once with its items and total, even if the student double-taps Place order |
+| 2.2 | Pickup slot selection | US-02 | Slot picker showing today's 15-minute pickup slots | Developer | Chennai | Implementation | 12.7 | 2.1 | Only future slots with spare capacity can be chosen |
+| 2.3 | Slot capacity control | US-11 | Manager setting for maximum orders per slot, enforced on the server | Developer | Vellore | Implementation | 16.7 | 2.2 | With capacity N, the (N+1)th concurrent order for that slot is rejected and no slot is ever over-booked |
+| 3.1 | Payment gateway integration | US-03, SP-01 | Gateway checkout in test mode, payment callback handling and payment records | Developer | Chennai | Implementation | 26.7 | 2.1, 7.2 | Successful, failed and duplicate callbacks are handled; an order is marked paid exactly once |
+| 3.2 | Cancellation and refund | US-06 | Cancel button before preparation starts and refund through the gateway | Developer | Chennai | Implementation | 18.0 | 3.1, 4.3 | Cancelling a not-yet-preparing order triggers one refund; orders already in preparation cannot be cancelled |
+| 4.1 | Token generation | US-04 | Unique daily token issued on payment confirmation | Developer | Chennai | Implementation | 12.7 | 3.1 | 1,000 simulated paid orders produce 1,000 distinct tokens with no gaps or duplicates |
+| 4.2 | Kitchen order queue | US-07 | Staff screen listing paid orders grouped and sorted by pickup slot | Developer | Vellore | Implementation | 17.3 | 4.1, 2.2 | New paid orders appear on the queue within 5 s, in slot order |
+| 4.3 | Order status updates | US-08 | Status workflow accepted, preparing, ready, collected | Developer | Vellore | Implementation | 12.7 | 4.2 | Only valid transitions are allowed and the student sees the new status within 5 s |
+| 4.4 | Token verification at counter | US-09 | Counter screen to enter or scan a token and hand over the order | Developer | Vellore | Implementation | 9.3 | 4.3 | A token can be collected only once and only when its order is ready |
+| 5.1 | Notification service integration | US-05 | Connection to the notification provider with message templates | Developer | Chennai | Implementation | 8.7 | 7.1 | A test notification is delivered to a registered device or number |
+| 5.2 | Order event notifications | US-05 | Confirmed, ready and refunded notifications triggered by order events | Developer | Chennai | Implementation | 12.7 | 5.1, 4.3 | Each event sends exactly one notification to the right student |
+| 6.1 | Accounts, login and staff roles | Scope: staff accounts | Student login, staff and manager accounts with role-based access | Architect | Chennai | Implementation | 16.7 | 7.1, 8.3 | Students cannot open staff or manager pages; the manager can create and disable staff accounts |
+| 6.2 | Daily sales and refunds summary | US-12 | Manager report of paid, cancelled and refunded orders with day totals | Developer | Vellore | Implementation | 12.7 | 3.2 | Report totals match the gateway's test-mode settlement for the same day |
+| 7.1 | Repository, CI and dev environment | Exp 1 DoD | Repo structure, branch rules, CI build and test pipeline, local dev setup | DevOps | Cloud | Deployment | 8.7 | 8.1 | Every push runs the build and tests on CI; a failing test blocks the merge |
+| 7.2 | Sprint 0 risk spikes | SP-02, SP-03 | Load-test result for a stub order API and a paper prototype reviewed with canteen staff | Architect | Vellore | Requirements | 17.3 | 8.1 | Load-test numbers and prototype feedback are recorded in the repo |
+| 7.3 | System and lunch-hour load testing | NFR (lunch peak) | End-to-end test suite and a load test of the lunch-hour burst | Quality lead | Cloud | Testing | 21.3 | 2.3, 4.4, 5.2, 6.2 | All Must stories pass end to end; 300 orders in 5 minutes with no lost or duplicate token or payment |
+| 7.4 | Cloud deployment and monitoring | Release | Production deployment, environment secrets, uptime and error monitoring | DevOps | Cloud | Deployment | 13.3 | 7.3 | The app is reachable on its public URL and an error raises an alert |
+| 8.1 | Planning, estimation and backlog | Exp 1, Exp 2 | Process model, backlog, WBS, estimates and schedule (Exp 1 and 2) | Product owner | Chennai | Project management | 12.0 | – | Baseline saved in ProjectLibre and tagged exp2-final |
+| 8.2 | Requirements specification | Exp 3 | SRS with use cases, NFRs and acceptance criteria | Product owner | Vellore | Requirements | 16.7 | 7.2 | Every backlog story traces to at least one SRS requirement |
+| 8.3 | Design models | Exp 4, Exp 5 | Architecture, UML (class, sequence, state) and database design | Architect | Chennai | Design | 20.7 | 8.2 | Every Must story is covered by at least one sequence diagram |
+| 8.4 | Final report, demo and handover | Final review | Final report, demo to faculty and canteen staff, handover notes | Product owner | Vellore | Project management | 12.7 | 7.4 | Demo runs the full order-to-collection flow on the deployed system |

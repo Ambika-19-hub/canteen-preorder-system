@@ -26,3 +26,6 @@ Course: BCSE301P – Software Engineering Lab
 
 ## Experiment 1
 Analysis and identification of a suitable software process model.
+
+## Experiment 2
+Work breakdown structure (product, process, geographic and role-based views), COCOMO and PERT estimation, and a ProjectLibre schedule. Files are in [`docs/exp2-wbs/`](docs/exp2-wbs/): report (`exp2-report.md`, `exp2-report.pdf`), WBS diagrams (`exp2-wbs.drawio` and PNGs), WBS dictionary, estimation sheet (`exp2-estimation.xlsx`) and schedule (`exp2-schedule.xml`, `exp2-schedule.pod`).

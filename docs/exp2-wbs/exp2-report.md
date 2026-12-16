@@ -323,9 +323,26 @@ The Canteen Pre-order and Token System was broken down into a three-level produc
 - Tag: `exp2-final`
 - Files in `docs/exp2-wbs/`: `exp2-report.md`, `exp2-wbs.drawio`, `wbs-product.png`, `wbs-process.png`, `wbs-geographic.png`, `wbs-role.png`, `exp2-wbs-dictionary.md`, `exp2-estimation.xlsx`, `exp2-schedule.xml`, `exp2-schedule.pod`, `exp2-gantt.pdf`; screenshots in `docs/screenshots/exp2/`
 
-![Repository state](../screenshots/exp2/Fig12_Repository_Tag.png)
 
-*Figure 12. Repository state after the Experiment 2 commit: the `exp2-final` tag on GitHub and the files under `docs/exp2-wbs/`.*
+![GitHub docs folder](../screenshots/exp2/Fig12_GitHub_Docs_Folder.jpg)
+
+*Figure 12. The `docs/exp2-wbs/` folder on GitHub with all Experiment 2 files.*
+
+![GitHub README](../screenshots/exp2/Fig13_GitHub_README.jpg)
+
+*Figure 13. Repository README on GitHub with the new Experiment 2 section.*
+
+![GitHub report preview](../screenshots/exp2/Fig14_GitHub_Report_Preview.jpg)
+
+*Figure 14. `exp2-report.md` rendered on GitHub, showing the product-based WBS.*
+
+![GitHub commits](../screenshots/exp2/Fig15_GitHub_Commits.jpg)
+
+*Figure 15. Commit history on `main`: the two Experiment 2 commits on 16 Dec 2026 after the Experiment 1 work.*
+
+![GitHub tags](../screenshots/exp2/Fig16_GitHub_Tags.jpg)
+
+*Figure 16. Tags page on GitHub showing `exp1-final` and `exp2-final`.*
 
 
 ## 10. AI-use declaration
